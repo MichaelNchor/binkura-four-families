@@ -22,11 +22,7 @@ Every album page from 5 to 80 is wired, across the four families:
 Two-photo pages (shown together in a single card): 9, 18, 30, 32, 41, 43, 44, 45,
 47, 55, 62, 70, 71, 73, 78.
 
-### One page still needs a photo
-
-**Page 49 — Gifty and Sokiya** (Haruna's daughter-in-law and her sister-in-law) is the
-only page with no matching image in your uploads, so it still shows a monogram. Drop
-`p49.jpg` here and it appears.
+Every wired page now has its photo, including **page 49 — Gifty and Sokiya**.
 
 ## Notes
 
